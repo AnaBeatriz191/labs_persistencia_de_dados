@@ -11,6 +11,16 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "express": "^5.2.1"
-  }
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnaBeatriz191/labs_persistencia_de_dados.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AnaBeatriz191/labs_persistencia_de_dados/issues"
+  },
+  "homepage": "https://github.com/AnaBeatriz191/labs_persistencia_de_dados#readme",
+  "devDependencies": {}
 }
